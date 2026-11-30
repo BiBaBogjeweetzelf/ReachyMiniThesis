@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reachy Mini Charades</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 40px;
+        }
+
+        #stimulusImage {
+            width: 350px;
+            max-width: 90%;
+            height: 260px;
+            object-fit: contain;
+            margin-top: 20px;
+        }
+
+        #message {
+            font-size: 22px;
+            margin-top: 25px;
+        }
+
+        #startButton {
+            font-size: 20px;
+            padding: 12px 25px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        #error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Charades with Reachy Mini</h1>
+
+    <p id="progress"></p>
+
+    <img id="stimulusImage" alt="Object picture" hidden>
+
+    <h2 id="concept"></h2>
+
+    <p id="message">Loading experiment...</p>
+
+    <button id="startButton" onclick="startGesture()" hidden>
+        Start Gesture
+    </button>
+
+    <p id="error"></p>
+
+    <script>
+
+        async function updatePage() {
+
+            try {
+                const response = await fetch("/api/state");
+                const data = await response.json();
+
+                const message = document.getElementById("message");
+                const concept = document.getElementById("concept");
+                const image = document.getElementById("stimulusImage");
+                const startButton = document.getElementById("startButton");
+                const progress = document.getElementById("progress");
+
+                // Show trial number
+                progress.textContent =
+                    "Trial " + data.trial_number + " of " + data.total_trials;
+
+                // Hide start button by default
+                startButton.hidden = true;
+
+                // Display the correct image for the current stage.
+                // During robot_response, keep the previous guess image.
+                if (data.stage !== "robot_response") {
+
+                    if (data.image) {
+                        image.hidden = false;
+
+                        if (image.getAttribute("src") !== data.image) {
+                            image.src = data.image;
+                        }
+                    } else {
+                        image.hidden = true;
+                        image.removeAttribute("src");
+                    }
+                }
+
+                // Show the target name only when gesturing
+                if (
+                    data.stage === "ready" ||
+                    data.stage === "countdown" ||
+                    data.stage === "gesturing" ||
+                    data.stage === "repair_ready" ||
+                    data.stage === "repair_countdown" ||
+                    data.stage === "repair_gesturing"
+                ) {
+                    concept.textContent = data.concept;
+                } else {
+                    concept.textContent = "";
+                }
+
+                // FIRST GESTURE
+
+                if (data.stage === "ready") {
+                    message.textContent = "Press Start when you are ready.";
+                    startButton.textContent = "Start Gesture";
+                    startButton.hidden = false;
+                }
+
+                else if (data.stage === "countdown") {
+                    message.textContent =
+                        "Get ready: " + Math.ceil(data.countdown);
+                }
+
+                else if (data.stage === "gesturing") {
+                    message.textContent = "Perform your gesture!";
+                }
+
+                // FIRST ROBOT GUESS
+
+                else if (data.stage === "guess") {
+                    message.textContent =
+                        "Reachy guesses: " + data.guess;
+
+                    if (data.guess_correct) {
+                        message.textContent += " — Correct!";
+                    } else {
+                        message.textContent += " — Incorrect!";
+                    }
+                }
+
+                // ROBOT RESPONSE (NEW)
+
+                else if (data.stage === "robot_response") {
+                    message.textContent = "Reachy Mini is responding...";
+                }
+
+                // SECOND GESTURE
+
+                else if (data.stage === "repair_ready") {
+                    message.textContent =
+                        "Try again! Press Start when you are ready.";
+
+                    startButton.textContent = "Start Second Gesture";
+                    startButton.hidden = false;
+                }
+
+                else if (data.stage === "repair_countdown") {
+                    message.textContent =
+                        "Get ready: " + Math.ceil(data.countdown);
+                }
+
+                else if (data.stage === "repair_gesturing") {
+                    message.textContent = "Perform your second gesture!";
+                }
+
+                // SECOND ROBOT GUESS
+
+                else if (data.stage === "repair_guess") {
+                    message.textContent =
+                        "Reachy guesses: " + data.guess;
+
+                    if (data.guess_correct) {
+                        message.textContent += " — Correct!";
+                    } else {
+                        message.textContent += " — Incorrect!";
+                    }
+                }
+
+                // END OF TRIAL
+
+                else if (data.stage === "finished") {
+                    message.textContent =
+                        "Trial finished. Please wait for the next trial.";
+                }
+
+                else if (data.stage === "session_finished") {
+                    message.textContent =
+                        "Experiment finished. Thank you for participating!";
+                    progress.textContent = "";
+                }
+
+                document.getElementById("error").textContent = "";
+
+            } catch (error) {
+                document.getElementById("error").textContent =
+                    "Connection error: " + error.message;
+            }
+        }
+
+
+        // Start a gesture when the participant clicks the button
+        async function startGesture() {
+
+            const button = document.getElementById("startButton");
+            button.disabled = true;
+
+            try {
+                const response = await fetch("/api/gesture/start", {
+                    method: "POST"
+                });
+
+                if (!response.ok) {
+                    throw new Error("Could not start gesture");
+                }
+
+                await updatePage();
+
+            } catch (error) {
+                document.getElementById("error").textContent = error.message;
+            }
+
+            button.disabled = false;
+        }
+
+
+        // Hide images that cannot be loaded
+        document.getElementById("stimulusImage").onerror = function () {
+            this.hidden = true;
+        };
+
+
+        // Update the page every 300 milliseconds
+        setInterval(updatePage, 300);
+
+        // Initial update
+        updatePage();
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,601 @@
+﻿participant_id,trial,target,trial_type,robot_guess,second_guess,target_image,guess_image,second_guess_image
+P01,1,Boat,Neutral,Cow,Table,images/boat.png,images/cow.png,images/table.png
+P01,2,Xylophone,Neutral,Book,Xylophone,images/xylophone.png,images/book.png,images/xylophone.png
+P01,3,Chair,Correct guess,Chair,,images/chair.png,images/chair.png,
+P01,4,Bed,Correct guess,Bed,,images/bed.png,images/bed.png,
+P01,5,Stairs,Expressive confusion,Comb,Cup,images/stairs.png,images/comb.png,images/cup.png
+P01,6,Bridge,Expressive confusion,Bed,Chair,images/bridge.png,images/bed.png,images/chair.png
+P01,7,Spoon,Neutral,Pig,Boat,images/spoon.png,images/pig.png,images/boat.png
+P01,8,Book,Correct guess,Book,,images/book.png,images/book.png,
+P01,9,Guitar,Expressive confusion,Pig,Triangle,images/guitar.png,images/pig.png,images/triangle.png
+P01,10,Triangle,Correct guess,Triangle,,images/triangle.png,images/triangle.png,
+P01,11,Toothbrush,Expressive confusion,Bed,Toothbrush,images/toothbrush.png,images/bed.png,images/toothbrush.png
+P01,12,Car,Expressive confusion,Book,Car,images/car.png,images/book.png,images/car.png
+P01,13,Violin,Neutral,Bed,Drum set,images/violin.png,images/bed.png,images/drum_set.png
+P01,14,Comb,Expressive confusion,Cup,Boat,images/comb.png,images/cup.png,images/boat.png
+P01,15,Fish,Correct guess,Fish,,images/fish.png,images/fish.png,
+P01,16,Lamp,Neutral,Bed,Chair,images/lamp.png,images/bed.png,images/chair.png
+P01,17,Train,Neutral,Crocodile,Train,images/train.png,images/crocodile.png,images/train.png
+P01,18,Piano,Expressive confusion,Bus,Piano,images/piano.png,images/bus.png,images/piano.png
+P01,19,Helicopter,Correct guess,Helicopter,,images/helicopter.png,images/helicopter.png,
+P01,20,Motorcycle,Neutral,Chair,Motorcycle,images/motorcycle.png,images/chair.png,images/motorcycle.png
+P01,21,Airplane,Correct guess,Airplane,,images/airplane.png,images/airplane.png,
+P01,22,Turtle,Neutral,Helicopter,Turtle,images/tortoise.png,images/helicopter.png,images/tortoise.png
+P01,23,Bus,Correct guess,Bus,,images/bus.png,images/bus.png,
+P01,24,Castle,Expressive confusion,Airplane,Castle,images/castle.png,images/airplane.png,images/castle.png
+P02,1,Train,Correct guess,Train,,images/train.png,images/train.png,
+P02,2,Crocodile,Expressive confusion,Chair,Crocodile,images/crocodile.png,images/chair.png,images/crocodile.png
+P02,3,Table,Expressive confusion,Car,Pencil,images/table.png,images/car.png,images/pencil.png
+P02,4,Boat,Correct guess,Boat,,images/boat.png,images/boat.png,
+P02,5,Cow,Neutral,Chair,Table,images/cow.png,images/chair.png,images/table.png
+P02,6,Helicopter,Expressive confusion,Toothbrush,Trumpet,images/helicopter.png,images/toothbrush.png,images/trumpet.png
+P02,7,Scissors,Neutral,Violin,Boat,images/scissors.png,images/violin.png,images/boat.png
+P02,8,Spoon,Correct guess,Spoon,,images/spoon.png,images/spoon.png,
+P02,9,Horse,Expressive confusion,Toothbrush,Horse,images/horse.png,images/toothbrush.png,images/horse.png
+P02,10,Pencil,Neutral,Motorcycle,Pencil,images/pencil.png,images/motorcycle.png,images/pencil.png
+P02,11,Cup,Expressive confusion,Pig,Drum set,images/cup.png,images/pig.png,images/drum_set.png
+P02,12,Bus,Expressive confusion,Violin,Bus,images/bus.png,images/violin.png,images/bus.png
+P02,13,Guitar,Neutral,Horse,Guitar,images/guitar.png,images/horse.png,images/guitar.png
+P02,14,Drum set,Correct guess,Drum set,,images/drum_set.png,images/drum_set.png,
+P02,15,Lamp,Correct guess,Lamp,,images/lamp.png,images/lamp.png,
+P02,16,Car,Neutral,Drum set,Table,images/car.png,images/drum_set.png,images/table.png
+P02,17,Castle,Neutral,Violin,Castle,images/castle.png,images/violin.png,images/castle.png
+P02,18,Bird,Correct guess,Bird,,images/bird.png,images/bird.png,
+P02,19,Airplane,Expressive confusion,Motorcycle,Airplane,images/airplane.png,images/motorcycle.png,images/airplane.png
+P02,20,Pig,Correct guess,Pig,,images/pig.png,images/pig.png,
+P02,21,Bridge,Neutral,Scissors,Bridge,images/bridge.png,images/scissors.png,images/bridge.png
+P02,22,Trumpet,Neutral,Motorcycle,Violin,images/trumpet.png,images/motorcycle.png,images/violin.png
+P02,23,Fish,Expressive confusion,Violin,Table,images/fish.png,images/violin.png,images/table.png
+P02,24,Motorcycle,Correct guess,Motorcycle,,images/motorcycle.png,images/motorcycle.png,
+P03,1,Triangle,Expressive confusion,Train,Cup,images/triangle.png,images/train.png,images/cup.png
+P03,2,Pig,Expressive confusion,Pencil,Horse,images/pig.png,images/pencil.png,images/horse.png
+P03,3,Cow,Correct guess,Cow,,images/cow.png,images/cow.png,
+P03,4,Horse,Neutral,Xylophone,Stairs,images/horse.png,images/xylophone.png,images/stairs.png
+P03,5,Bed,Expressive confusion,Spoon,Bed,images/bed.png,images/spoon.png,images/bed.png
+P03,6,Piano,Neutral,Cup,Piano,images/piano.png,images/cup.png,images/piano.png
+P03,7,Xylophone,Correct guess,Xylophone,,images/xylophone.png,images/xylophone.png,
+P03,8,Trumpet,Correct guess,Trumpet,,images/trumpet.png,images/trumpet.png,
+P03,9,Train,Expressive confusion,Guitar,Train,images/train.png,images/guitar.png,images/train.png
+P03,10,Pencil,Correct guess,Pencil,,images/pencil.png,images/pencil.png,
+P03,11,Stairs,Neutral,Bird,Boat,images/stairs.png,images/bird.png,images/boat.png
+P03,12,Drum set,Expressive confusion,Cup,Drum set,images/drum_set.png,images/cup.png,images/drum_set.png
+P03,13,Scissors,Correct guess,Scissors,,images/scissors.png,images/scissors.png,
+P03,14,Comb,Neutral,Helicopter,Spoon,images/comb.png,images/helicopter.png,images/spoon.png
+P03,15,Table,Neutral,Spoon,Table,images/table.png,images/spoon.png,images/table.png
+P03,16,Chair,Expressive confusion,Table,Bridge,images/chair.png,images/table.png,images/bridge.png
+P03,17,Cup,Neutral,Triangle,Cup,images/cup.png,images/triangle.png,images/cup.png
+P03,18,Bridge,Correct guess,Bridge,,images/bridge.png,images/bridge.png,
+P03,19,Toothbrush,Neutral,Pencil,Toothbrush,images/toothbrush.png,images/pencil.png,images/toothbrush.png
+P03,20,Bird,Expressive confusion,Trumpet,Bird,images/bird.png,images/trumpet.png,images/bird.png
+P03,21,Crocodile,Neutral,Spoon,Motorcycle,images/crocodile.png,images/spoon.png,images/motorcycle.png
+P03,22,Violin,Correct guess,Violin,,images/violin.png,images/violin.png,
+P03,23,Turtle,Correct guess,Turtle,,images/tortoise.png,images/tortoise.png,
+P03,24,Book,Expressive confusion,Piano,Turtle,images/book.png,images/piano.png,images/tortoise.png
+P04,1,Xylophone,Expressive confusion,Triangle,Bird,images/xylophone.png,images/triangle.png,images/bird.png
+P04,2,Turtle,Expressive confusion,Horse,Scissors,images/tortoise.png,images/horse.png,images/scissors.png
+P04,3,Bed,Neutral,Horse,Table,images/bed.png,images/horse.png,images/table.png
+P04,4,Comb,Correct guess,Comb,,images/comb.png,images/comb.png,
+P04,5,Violin,Expressive confusion,Stairs,Violin,images/violin.png,images/stairs.png,images/violin.png
+P04,6,Airplane,Neutral,Guitar,Comb,images/airplane.png,images/guitar.png,images/comb.png
+P04,7,Guitar,Correct guess,Guitar,,images/guitar.png,images/guitar.png,
+P04,8,Fish,Neutral,Drum set,Fish,images/fish.png,images/drum_set.png,images/fish.png
+P04,9,Chair,Neutral,Lamp,Castle,images/chair.png,images/lamp.png,images/castle.png
+P04,10,Motorcycle,Expressive confusion,Bus,Cow,images/motorcycle.png,images/bus.png,images/cow.png
+P04,11,Book,Neutral,Pencil,Book,images/book.png,images/pencil.png,images/book.png
+P04,12,Cow,Expressive confusion,Crocodile,Cow,images/cow.png,images/crocodile.png,images/cow.png
+P04,13,Boat,Expressive confusion,Cow,Boat,images/boat.png,images/cow.png,images/boat.png
+P04,14,Piano,Correct guess,Piano,,images/piano.png,images/piano.png,
+P04,15,Stairs,Correct guess,Stairs,,images/stairs.png,images/stairs.png,
+P04,16,Lamp,Expressive confusion,Drum set,Bed,images/lamp.png,images/drum_set.png,images/bed.png
+P04,17,Toothbrush,Correct guess,Toothbrush,,images/toothbrush.png,images/toothbrush.png,
+P04,18,Triangle,Neutral,Fish,Triangle,images/triangle.png,images/fish.png,images/triangle.png
+P04,19,Car,Correct guess,Car,,images/car.png,images/car.png,
+P04,20,Spoon,Expressive confusion,Pencil,Spoon,images/spoon.png,images/pencil.png,images/spoon.png
+P04,21,Helicopter,Neutral,Drum set,Helicopter,images/helicopter.png,images/drum_set.png,images/helicopter.png
+P04,22,Castle,Correct guess,Castle,,images/castle.png,images/castle.png,
+P04,23,Cup,Correct guess,Cup,,images/cup.png,images/cup.png,
+P04,24,Bus,Neutral,Chair,Bridge,images/bus.png,images/chair.png,images/bridge.png
+P05,1,Horse,Correct guess,Horse,,images/horse.png,images/horse.png,
+P05,2,Pencil,Expressive confusion,Helicopter,Pencil,images/pencil.png,images/helicopter.png,images/pencil.png
+P05,3,Chair,Correct guess,Chair,,images/chair.png,images/chair.png,
+P05,4,Bridge,Expressive confusion,Book,Trumpet,images/bridge.png,images/book.png,images/trumpet.png
+P05,5,Spoon,Neutral,Cup,Table,images/spoon.png,images/cup.png,images/table.png
+P05,6,Boat,Neutral,Bus,Crocodile,images/boat.png,images/bus.png,images/crocodile.png
+P05,7,Scissors,Expressive confusion,Chair,Comb,images/scissors.png,images/chair.png,images/comb.png
+P05,8,Fish,Correct guess,Fish,,images/fish.png,images/fish.png,
+P05,9,Train,Neutral,Helicopter,Train,images/train.png,images/helicopter.png,images/train.png
+P05,10,Guitar,Expressive confusion,Cup,Horse,images/guitar.png,images/cup.png,images/horse.png
+P05,11,Motorcycle,Neutral,Guitar,Chair,images/motorcycle.png,images/guitar.png,images/chair.png
+P05,12,Trumpet,Expressive confusion,Train,Trumpet,images/trumpet.png,images/train.png,images/trumpet.png
+P05,13,Helicopter,Correct guess,Helicopter,,images/helicopter.png,images/helicopter.png,
+P05,14,Castle,Expressive confusion,Bird,Motorcycle,images/castle.png,images/bird.png,images/motorcycle.png
+P05,15,Bus,Correct guess,Bus,,images/bus.png,images/bus.png,
+P05,16,Crocodile,Correct guess,Crocodile,,images/crocodile.png,images/crocodile.png,
+P05,17,Car,Expressive confusion,Turtle,Car,images/car.png,images/tortoise.png,images/car.png
+P05,18,Toothbrush,Expressive confusion,Car,Toothbrush,images/toothbrush.png,images/car.png,images/toothbrush.png
+P05,19,Drum set,Neutral,Bed,Drum set,images/drum_set.png,images/bed.png,images/drum_set.png
+P05,20,Bird,Neutral,Violin,Table,images/bird.png,images/violin.png,images/table.png
+P05,21,Airplane,Correct guess,Airplane,,images/airplane.png,images/airplane.png,
+P05,22,Lamp,Neutral,Comb,Lamp,images/lamp.png,images/comb.png,images/lamp.png
+P05,23,Table,Correct guess,Table,,images/table.png,images/table.png,
+P05,24,Pig,Neutral,Comb,Pig,images/pig.png,images/comb.png,images/pig.png
+P06,1,Turtle,Neutral,Boat,Turtle,images/tortoise.png,images/boat.png,images/tortoise.png
+P06,2,Bed,Correct guess,Bed,,images/bed.png,images/bed.png,
+P06,3,Piano,Expressive confusion,Crocodile,Spoon,images/piano.png,images/crocodile.png,images/spoon.png
+P06,4,Xylophone,Neutral,Guitar,Xylophone,images/xylophone.png,images/guitar.png,images/xylophone.png
+P06,5,Trumpet,Neutral,Fish,Bus,images/trumpet.png,images/fish.png,images/bus.png
+P06,6,Train,Correct guess,Train,,images/train.png,images/train.png,
+P06,7,Comb,Expressive confusion,Bed,Crocodile,images/comb.png,images/bed.png,images/crocodile.png
+P06,8,Violin,Neutral,Horse,Bird,images/violin.png,images/horse.png,images/bird.png
+P06,9,Pencil,Neutral,Turtle,Horse,images/pencil.png,images/tortoise.png,images/horse.png
+P06,10,Helicopter,Expressive confusion,Guitar,Turtle,images/helicopter.png,images/guitar.png,images/tortoise.png
+P06,11,Book,Correct guess,Book,,images/book.png,images/book.png,
+P06,12,Horse,Expressive confusion,Table,Horse,images/horse.png,images/table.png,images/horse.png
+P06,13,Cow,Neutral,Book,Bus,images/cow.png,images/book.png,images/bus.png
+P06,14,Cup,Expressive confusion,Table,Cup,images/cup.png,images/table.png,images/cup.png
+P06,15,Drum set,Correct guess,Drum set,,images/drum_set.png,images/drum_set.png,
+P06,16,Crocodile,Expressive confusion,Toothbrush,Lamp,images/crocodile.png,images/toothbrush.png,images/lamp.png
+P06,17,Bird,Correct guess,Bird,,images/bird.png,images/bird.png,
+P06,18,Triangle,Correct guess,Triangle,,images/triangle.png,images/triangle.png,
+P06,19,Scissors,Neutral,Drum set,Scissors,images/scissors.png,images/drum_set.png,images/scissors.png
+P06,20,Bridge,Neutral,Bird,Bridge,images/bridge.png,images/bird.png,images/bridge.png
+P06,21,Pig,Correct guess,Pig,,images/pig.png,images/pig.png,
+P06,22,Table,Expressive confusion,Triangle,Table,images/table.png,images/triangle.png,images/table.png
+P06,23,Boat,Correct guess,Boat,,images/boat.png,images/boat.png,
+P06,24,Stairs,Expressive confusion,Cow,Stairs,images/stairs.png,images/cow.png,images/stairs.png
+P07,1,Cow,Correct guess,Cow,,images/cow.png,images/cow.png,
+P07,2,Comb,Neutral,Boat,Comb,images/comb.png,images/boat.png,images/comb.png
+P07,3,Airplane,Expressive confusion,Bridge,Cup,images/airplane.png,images/bridge.png,images/cup.png
+P07,4,Car,Neutral,Bed,Book,images/car.png,images/bed.png,images/book.png
+P07,5,Bus,Expressive confusion,Stairs,Spoon,images/bus.png,images/stairs.png,images/spoon.png
+P07,6,Bed,Expressive confusion,Airplane,Bed,images/bed.png,images/airplane.png,images/bed.png
+P07,7,Trumpet,Correct guess,Trumpet,,images/trumpet.png,images/trumpet.png,
+P07,8,Bird,Expressive confusion,Xylophone,Cow,images/bird.png,images/xylophone.png,images/cow.png
+P07,9,Turtle,Correct guess,Turtle,,images/tortoise.png,images/tortoise.png,
+P07,10,Book,Expressive confusion,Turtle,Book,images/book.png,images/tortoise.png,images/book.png
+P07,11,Motorcycle,Correct guess,Motorcycle,,images/motorcycle.png,images/motorcycle.png,
+P07,12,Castle,Neutral,Boat,Crocodile,images/castle.png,images/boat.png,images/crocodile.png
+P07,13,Piano,Neutral,Horse,Piano,images/piano.png,images/horse.png,images/piano.png
+P07,14,Triangle,Expressive confusion,Scissors,Triangle,images/triangle.png,images/scissors.png,images/triangle.png
+P07,15,Fish,Expressive confusion,Cow,Toothbrush,images/fish.png,images/cow.png,images/toothbrush.png
+P07,16,Violin,Correct guess,Violin,,images/violin.png,images/violin.png,
+P07,17,Chair,Expressive confusion,Bus,Chair,images/chair.png,images/bus.png,images/chair.png
+P07,18,Toothbrush,Neutral,Horse,Xylophone,images/toothbrush.png,images/horse.png,images/xylophone.png
+P07,19,Xylophone,Correct guess,Xylophone,,images/xylophone.png,images/xylophone.png,
+P07,20,Guitar,Neutral,Piano,Guitar,images/guitar.png,images/piano.png,images/guitar.png
+P07,21,Spoon,Correct guess,Spoon,,images/spoon.png,images/spoon.png,
+P07,22,Lamp,Correct guess,Lamp,,images/lamp.png,images/lamp.png,
+P07,23,Stairs,Neutral,Castle,Drum set,images/stairs.png,images/castle.png,images/drum_set.png
+P07,24,Cup,Neutral,Car,Cup,images/cup.png,images/car.png,images/cup.png
+P08,1,Violin,Expressive confusion,Airplane,Turtle,images/violin.png,images/airplane.png,images/tortoise.png
+P08,2,Stairs,Correct guess,Stairs,,images/stairs.png,images/stairs.png,
+P08,3,Car,Correct guess,Car,,images/car.png,images/car.png,
+P08,4,Boat,Expressive confusion,Pencil,Table,images/boat.png,images/pencil.png,images/table.png
+P08,5,Bus,Neutral,Scissors,Spoon,images/bus.png,images/scissors.png,images/spoon.png
+P08,6,Chair,Neutral,Horse,Chair,images/chair.png,images/horse.png,images/chair.png
+P08,7,Pig,Expressive confusion,Comb,Pig,images/pig.png,images/comb.png,images/pig.png
+P08,8,Pencil,Correct guess,Pencil,,images/pencil.png,images/pencil.png,
+P08,9,Lamp,Expressive confusion,Helicopter,Lamp,images/lamp.png,images/helicopter.png,images/lamp.png
+P08,10,Motorcycle,Expressive confusion,Crocodile,Bird,images/motorcycle.png,images/crocodile.png,images/bird.png
+P08,11,Bridge,Correct guess,Bridge,,images/bridge.png,images/bridge.png,
+P08,12,Helicopter,Neutral,Train,Car,images/helicopter.png,images/train.png,images/car.png
+P08,13,Castle,Correct guess,Castle,,images/castle.png,images/castle.png,
+P08,14,Fish,Neutral,Pencil,Bus,images/fish.png,images/pencil.png,images/bus.png
+P08,15,Scissors,Correct guess,Scissors,,images/scissors.png,images/scissors.png,
+P08,16,Toothbrush,Correct guess,Toothbrush,,images/toothbrush.png,images/toothbrush.png,
+P08,17,Table,Neutral,Airplane,Cup,images/table.png,images/airplane.png,images/cup.png
+P08,18,Spoon,Expressive confusion,Airplane,Spoon,images/spoon.png,images/airplane.png,images/spoon.png
+P08,19,Crocodile,Neutral,Pig,Crocodile,images/crocodile.png,images/pig.png,images/crocodile.png
+P08,20,Drum set,Expressive confusion,Cup,Trumpet,images/drum_set.png,images/cup.png,images/trumpet.png
+P08,21,Train,Expressive confusion,Guitar,Train,images/train.png,images/guitar.png,images/train.png
+P08,22,Guitar,Correct guess,Guitar,,images/guitar.png,images/guitar.png,
+P08,23,Horse,Neutral,Book,Horse,images/horse.png,images/book.png,images/horse.png
+P08,24,Airplane,Neutral,Guitar,Airplane,images/airplane.png,images/guitar.png,images/airplane.png
+P09,1,Train,Neutral,Castle,Fish,images/train.png,images/castle.png,images/fish.png
+P09,2,Triangle,Neutral,Xylophone,Cup,images/triangle.png,images/xylophone.png,images/cup.png
+P09,3,Turtle,Expressive confusion,Piano,Turtle,images/tortoise.png,images/piano.png,images/tortoise.png
+P09,4,Helicopter,Correct guess,Helicopter,,images/helicopter.png,images/helicopter.png,
+P09,5,Boat,Neutral,Airplane,Boat,images/boat.png,images/airplane.png,images/boat.png
+P09,6,Bed,Neutral,Spoon,Xylophone,images/bed.png,images/spoon.png,images/xylophone.png
+P09,7,Xylophone,Expressive confusion,Horse,Scissors,images/xylophone.png,images/horse.png,images/scissors.png
+P09,8,Book,Neutral,Train,Book,images/book.png,images/train.png,images/book.png
+P09,9,Scissors,Expressive confusion,Fish,Train,images/scissors.png,images/fish.png,images/train.png
+P09,10,Crocodile,Correct guess,Crocodile,,images/crocodile.png,images/crocodile.png,
+P09,11,Cow,Expressive confusion,Scissors,Fish,images/cow.png,images/scissors.png,images/fish.png
+P09,12,Comb,Correct guess,Comb,,images/comb.png,images/comb.png,
+P09,13,Guitar,Expressive confusion,Table,Guitar,images/guitar.png,images/table.png,images/guitar.png
+P09,14,Trumpet,Expressive confusion,Comb,Chair,images/trumpet.png,images/comb.png,images/chair.png
+P09,15,Bus,Correct guess,Bus,,images/bus.png,images/bus.png,
+P09,16,Pencil,Expressive confusion,Bird,Pencil,images/pencil.png,images/bird.png,images/pencil.png
+P09,17,Bird,Neutral,Trumpet,Bridge,images/bird.png,images/trumpet.png,images/bridge.png
+P09,18,Piano,Correct guess,Piano,,images/piano.png,images/piano.png,
+P09,19,Cup,Correct guess,Cup,,images/cup.png,images/cup.png,
+P09,20,Pig,Neutral,Xylophone,Pig,images/pig.png,images/xylophone.png,images/pig.png
+P09,21,Drum set,Neutral,Trumpet,Drum set,images/drum_set.png,images/trumpet.png,images/drum_set.png
+P09,22,Table,Correct guess,Table,,images/table.png,images/table.png,
+P09,23,Bridge,Expressive confusion,Bird,Bridge,images/bridge.png,images/bird.png,images/bridge.png
+P09,24,Horse,Correct guess,Horse,,images/horse.png,images/horse.png,
+P10,1,Xylophone,Neutral,Violin,Triangle,images/xylophone.png,images/violin.png,images/triangle.png
+P10,2,Pig,Correct guess,Pig,,images/pig.png,images/pig.png,
+P10,3,Piano,Expressive confusion,Comb,Piano,images/piano.png,images/comb.png,images/piano.png
+P10,4,Fish,Correct guess,Fish,,images/fish.png,images/fish.png,
+P10,5,Motorcycle,Neutral,Bridge,Motorcycle,images/motorcycle.png,images/bridge.png,images/motorcycle.png
+P10,6,Cow,Neutral,Piano,Cow,images/cow.png,images/piano.png,images/cow.png
+P10,7,Chair,Correct guess,Chair,,images/chair.png,images/chair.png,
+P10,8,Castle,Expressive confusion,Violin,Toothbrush,images/castle.png,images/violin.png,images/toothbrush.png
+P10,9,Toothbrush,Expressive confusion,Xylophone,Lamp,images/toothbrush.png,images/xylophone.png,images/lamp.png
+P10,10,Triangle,Correct guess,Triangle,,images/triangle.png,images/triangle.png,
+P10,11,Lamp,Neutral,Castle,Drum set,images/lamp.png,images/castle.png,images/drum_set.png
+P10,12,Spoon,Neutral,Helicopter,Spoon,images/spoon.png,images/helicopter.png,images/spoon.png
+P10,13,Cup,Expressive confusion,Trumpet,Bridge,images/cup.png,images/trumpet.png,images/bridge.png
+P10,14,Turtle,Neutral,Crocodile,Book,images/tortoise.png,images/crocodile.png,images/book.png
+P10,15,Bed,Correct guess,Bed,,images/bed.png,images/bed.png,
+P10,16,Airplane,Correct guess,Airplane,,images/airplane.png,images/airplane.png,
+P10,17,Trumpet,Neutral,Table,Trumpet,images/trumpet.png,images/table.png,images/trumpet.png
+P10,18,Car,Expressive confusion,Fish,Violin,images/car.png,images/fish.png,images/violin.png
+P10,19,Horse,Expressive confusion,Fish,Horse,images/horse.png,images/fish.png,images/horse.png
+P10,20,Violin,Neutral,Fish,Pig,images/violin.png,images/fish.png,images/pig.png
+P10,21,Book,Correct guess,Book,,images/book.png,images/book.png,
+P10,22,Stairs,Expressive confusion,Trumpet,Stairs,images/stairs.png,images/trumpet.png,images/stairs.png
+P10,23,Comb,Expressive confusion,Pig,Comb,images/comb.png,images/pig.png,images/comb.png
+P10,24,Bird,Correct guess,Bird,,images/bird.png,images/bird.png,
+P11,1,Bridge,Neutral,Spoon,Violin,images/bridge.png,images/spoon.png,images/violin.png
+P11,2,Spoon,Correct guess,Spoon,,images/spoon.png,images/spoon.png,
+P11,3,Car,Neutral,Xylophone,Car,images/car.png,images/xylophone.png,images/car.png
+P11,4,Triangle,Expressive confusion,Table,Helicopter,images/triangle.png,images/table.png,images/helicopter.png
+P11,5,Boat,Correct guess,Boat,,images/boat.png,images/boat.png,
+P11,6,Table,Expressive confusion,Airplane,Guitar,images/table.png,images/airplane.png,images/guitar.png
+P11,7,Scissors,Neutral,Bird,Train,images/scissors.png,images/bird.png,images/train.png
+P11,8,Helicopter,Expressive confusion,Lamp,Helicopter,images/helicopter.png,images/lamp.png,images/helicopter.png
+P11,9,Drum set,Correct guess,Drum set,,images/drum_set.png,images/drum_set.png,
+P11,10,Violin,Correct guess,Violin,,images/violin.png,images/violin.png,
+P11,11,Pencil,Neutral,Fish,Train,images/pencil.png,images/fish.png,images/train.png
+P11,12,Castle,Neutral,Helicopter,Castle,images/castle.png,images/helicopter.png,images/castle.png
+P11,13,Xylophone,Correct guess,Xylophone,,images/xylophone.png,images/xylophone.png,
+P11,14,Guitar,Neutral,Train,Bridge,images/guitar.png,images/train.png,images/bridge.png
+P11,15,Fish,Expressive confusion,Airplane,Fish,images/fish.png,images/airplane.png,images/fish.png
+P11,16,Lamp,Correct guess,Lamp,,images/lamp.png,images/lamp.png,
+P11,17,Train,Correct guess,Train,,images/train.png,images/train.png,
+P11,18,Crocodile,Expressive confusion,Triangle,Motorcycle,images/crocodile.png,images/triangle.png,images/motorcycle.png
+P11,19,Stairs,Neutral,Drum set,Stairs,images/stairs.png,images/drum_set.png,images/stairs.png
+P11,20,Chair,Expressive confusion,Cup,Train,images/chair.png,images/cup.png,images/train.png
+P11,21,Bus,Expressive confusion,Book,Bus,images/bus.png,images/book.png,images/bus.png
+P11,22,Toothbrush,Neutral,Pencil,Toothbrush,images/toothbrush.png,images/pencil.png,images/toothbrush.png
+P11,23,Motorcycle,Correct guess,Motorcycle,,images/motorcycle.png,images/motorcycle.png,
+P11,24,Airplane,Expressive confusion,Xylophone,Airplane,images/airplane.png,images/xylophone.png,images/airplane.png
+P12,1,Trumpet,Correct guess,Trumpet,,images/trumpet.png,images/trumpet.png,
+P12,2,Table,Neutral,Bridge,Bird,images/table.png,images/bridge.png,images/bird.png
+P12,3,Comb,Neutral,Motorcycle,Comb,images/comb.png,images/motorcycle.png,images/comb.png
+P12,4,Pig,Expressive confusion,Bridge,Airplane,images/pig.png,images/bridge.png,images/airplane.png
+P12,5,Bus,Neutral,Piano,Bus,images/bus.png,images/piano.png,images/bus.png
+P12,6,Drum set,Expressive confusion,Cup,Drum set,images/drum_set.png,images/cup.png,images/drum_set.png
+P12,7,Horse,Neutral,Scissors,Trumpet,images/horse.png,images/scissors.png,images/trumpet.png
+P12,8,Bed,Expressive confusion,Bus,Scissors,images/bed.png,images/bus.png,images/scissors.png
+P12,9,Lamp,Expressive confusion,Train,Lamp,images/lamp.png,images/train.png,images/lamp.png
+P12,10,Crocodile,Neutral,Bed,Crocodile,images/crocodile.png,images/bed.png,images/crocodile.png
+P12,11,Piano,Neutral,Helicopter,Pig,images/piano.png,images/helicopter.png,images/pig.png
+P12,12,Turtle,Correct guess,Turtle,,images/tortoise.png,images/tortoise.png,
+P12,13,Book,Expressive confusion,Drum set,Book,images/book.png,images/drum_set.png,images/book.png
+P12,14,Pencil,Correct guess,Pencil,,images/pencil.png,images/pencil.png,
+P12,15,Bridge,Correct guess,Bridge,,images/bridge.png,images/bridge.png,
+P12,16,Bird,Expressive confusion,Bed,Stairs,images/bird.png,images/bed.png,images/stairs.png
+P12,17,Scissors,Correct guess,Scissors,,images/scissors.png,images/scissors.png,
+P12,18,Train,Expressive confusion,Spoon,Chair,images/train.png,images/spoon.png,images/chair.png
+P12,19,Cow,Correct guess,Cow,,images/cow.png,images/cow.png,
+P12,20,Cup,Neutral,Boat,Scissors,images/cup.png,images/boat.png,images/scissors.png
+P12,21,Helicopter,Neutral,Train,Helicopter,images/helicopter.png,images/train.png,images/helicopter.png
+P12,22,Castle,Correct guess,Castle,,images/castle.png,images/castle.png,
+P12,23,Boat,Expressive confusion,Table,Boat,images/boat.png,images/table.png,images/boat.png
+P12,24,Guitar,Correct guess,Guitar,,images/guitar.png,images/guitar.png,
+P13,1,Xylophone,Expressive confusion,Spoon,Xylophone,images/xylophone.png,images/spoon.png,images/xylophone.png
+P13,2,Cow,Expressive confusion,Boat,Piano,images/cow.png,images/boat.png,images/piano.png
+P13,3,Horse,Correct guess,Horse,,images/horse.png,images/horse.png,
+P13,4,Crocodile,Correct guess,Crocodile,,images/crocodile.png,images/crocodile.png,
+P13,5,Turtle,Expressive confusion,Car,Horse,images/tortoise.png,images/car.png,images/horse.png
+P13,6,Chair,Neutral,Toothbrush,Chair,images/chair.png,images/toothbrush.png,images/chair.png
+P13,7,Cup,Correct guess,Cup,,images/cup.png,images/cup.png,
+P13,8,Trumpet,Expressive confusion,Helicopter,Trumpet,images/trumpet.png,images/helicopter.png,images/trumpet.png
+P13,9,Stairs,Correct guess,Stairs,,images/stairs.png,images/stairs.png,
+P13,10,Book,Neutral,Castle,Book,images/book.png,images/castle.png,images/book.png
+P13,11,Fish,Neutral,Xylophone,Cup,images/fish.png,images/xylophone.png,images/cup.png
+P13,12,Motorcycle,Expressive confusion,Triangle,Motorcycle,images/motorcycle.png,images/triangle.png,images/motorcycle.png
+P13,13,Spoon,Expressive confusion,Bus,Book,images/spoon.png,images/bus.png,images/book.png
+P13,14,Bed,Neutral,Scissors,Triangle,images/bed.png,images/scissors.png,images/triangle.png
+P13,15,Car,Correct guess,Car,,images/car.png,images/car.png,
+P13,16,Piano,Correct guess,Piano,,images/piano.png,images/piano.png,
+P13,17,Pig,Neutral,Crocodile,Pencil,images/pig.png,images/crocodile.png,images/pencil.png
+P13,18,Pencil,Expressive confusion,Scissors,Pencil,images/pencil.png,images/scissors.png,images/pencil.png
+P13,19,Toothbrush,Correct guess,Toothbrush,,images/toothbrush.png,images/toothbrush.png,
+P13,20,Triangle,Neutral,Xylophone,Triangle,images/triangle.png,images/xylophone.png,images/triangle.png
+P13,21,Comb,Correct guess,Comb,,images/comb.png,images/comb.png,
+P13,22,Airplane,Neutral,Table,Airplane,images/airplane.png,images/table.png,images/airplane.png
+P13,23,Bird,Neutral,Drum set,Xylophone,images/bird.png,images/drum_set.png,images/xylophone.png
+P13,24,Violin,Expressive confusion,Cow,Guitar,images/violin.png,images/cow.png,images/guitar.png
+P14,1,Fish,Correct guess,Fish,,images/fish.png,images/fish.png,
+P14,2,Lamp,Neutral,Triangle,Cow,images/lamp.png,images/triangle.png,images/cow.png
+P14,3,Helicopter,Correct guess,Helicopter,,images/helicopter.png,images/helicopter.png,
+P14,4,Boat,Neutral,Lamp,Boat,images/boat.png,images/lamp.png,images/boat.png
+P14,5,Xylophone,Neutral,Fish,Xylophone,images/xylophone.png,images/fish.png,images/xylophone.png
+P14,6,Stairs,Expressive confusion,Chair,Stairs,images/stairs.png,images/chair.png,images/stairs.png
+P14,7,Castle,Expressive confusion,Airplane,Castle,images/castle.png,images/airplane.png,images/castle.png
+P14,8,Triangle,Correct guess,Triangle,,images/triangle.png,images/triangle.png,
+P14,9,Violin,Neutral,Bird,Table,images/violin.png,images/bird.png,images/table.png
+P14,10,Bus,Correct guess,Bus,,images/bus.png,images/bus.png,
+P14,11,Table,Correct guess,Table,,images/table.png,images/table.png,
+P14,12,Toothbrush,Expressive confusion,Motorcycle,Guitar,images/toothbrush.png,images/motorcycle.png,images/guitar.png
+P14,13,Spoon,Neutral,Book,Spoon,images/spoon.png,images/book.png,images/spoon.png
+P14,14,Bridge,Expressive confusion,Castle,Bridge,images/bridge.png,images/castle.png,images/bridge.png
+P14,15,Guitar,Expressive confusion,Pig,Boat,images/guitar.png,images/pig.png,images/boat.png
+P14,16,Bed,Correct guess,Bed,,images/bed.png,images/bed.png,
+P14,17,Car,Expressive confusion,Trumpet,Fish,images/car.png,images/trumpet.png,images/fish.png
+P14,18,Train,Neutral,Pig,Train,images/train.png,images/pig.png,images/train.png
+P14,19,Chair,Correct guess,Chair,,images/chair.png,images/chair.png,
+P14,20,Drum set,Neutral,Table,Stairs,images/drum_set.png,images/table.png,images/stairs.png
+P14,21,Motorcycle,Neutral,Guitar,Boat,images/motorcycle.png,images/guitar.png,images/boat.png
+P14,22,Airplane,Correct guess,Airplane,,images/airplane.png,images/airplane.png,
+P14,23,Scissors,Expressive confusion,Crocodile,Scissors,images/scissors.png,images/crocodile.png,images/scissors.png
+P14,24,Comb,Expressive confusion,Train,Fish,images/comb.png,images/train.png,images/fish.png
+P15,1,Bridge,Neutral,Triangle,Guitar,images/bridge.png,images/triangle.png,images/guitar.png
+P15,2,Bus,Expressive confusion,Trumpet,Horse,images/bus.png,images/trumpet.png,images/horse.png
+P15,3,Piano,Expressive confusion,Castle,Piano,images/piano.png,images/castle.png,images/piano.png
+P15,4,Lamp,Correct guess,Lamp,,images/lamp.png,images/lamp.png,
+P15,5,Boat,Correct guess,Boat,,images/boat.png,images/boat.png,
+P15,6,Pencil,Neutral,Piano,Pencil,images/pencil.png,images/piano.png,images/pencil.png
+P15,7,Bird,Correct guess,Bird,,images/bird.png,images/bird.png,
+P15,8,Airplane,Expressive confusion,Boat,Airplane,images/airplane.png,images/boat.png,images/airplane.png
+P15,9,Cup,Expressive confusion,Bed,Guitar,images/cup.png,images/bed.png,images/guitar.png
+P15,10,Book,Correct guess,Book,,images/book.png,images/book.png,
+P15,11,Turtle,Neutral,Boat,Crocodile,images/tortoise.png,images/boat.png,images/crocodile.png
+P15,12,Train,Correct guess,Train,,images/train.png,images/train.png,
+P15,13,Horse,Expressive confusion,Violin,Horse,images/horse.png,images/violin.png,images/horse.png
+P15,14,Guitar,Neutral,Pig,Pencil,images/guitar.png,images/pig.png,images/pencil.png
+P15,15,Drum set,Correct guess,Drum set,,images/drum_set.png,images/drum_set.png,
+P15,16,Table,Expressive confusion,Castle,Table,images/table.png,images/castle.png,images/table.png
+P15,17,Scissors,Neutral,Airplane,Scissors,images/scissors.png,images/airplane.png,images/scissors.png
+P15,18,Cow,Neutral,Motorcycle,Trumpet,images/cow.png,images/motorcycle.png,images/trumpet.png
+P15,19,Spoon,Correct guess,Spoon,,images/spoon.png,images/spoon.png,
+P15,20,Trumpet,Neutral,Bed,Trumpet,images/trumpet.png,images/bed.png,images/trumpet.png
+P15,21,Crocodile,Expressive confusion,Drum set,Pig,images/crocodile.png,images/drum_set.png,images/pig.png
+P15,22,Helicopter,Expressive confusion,Cow,Pencil,images/helicopter.png,images/cow.png,images/pencil.png
+P15,23,Pig,Correct guess,Pig,,images/pig.png,images/pig.png,
+P15,24,Castle,Neutral,Helicopter,Castle,images/castle.png,images/helicopter.png,images/castle.png
+P16,1,Triangle,Expressive confusion,Boat,Triangle,images/triangle.png,images/boat.png,images/triangle.png
+P16,2,Cup,Neutral,Castle,Boat,images/cup.png,images/castle.png,images/boat.png
+P16,3,Bird,Expressive confusion,Scissors,Pencil,images/bird.png,images/scissors.png,images/pencil.png
+P16,4,Violin,Correct guess,Violin,,images/violin.png,images/violin.png,
+P16,5,Motorcycle,Correct guess,Motorcycle,,images/motorcycle.png,images/motorcycle.png,
+P16,6,Car,Neutral,Boat,Car,images/car.png,images/boat.png,images/car.png
+P16,7,Crocodile,Neutral,Boat,Crocodile,images/crocodile.png,images/boat.png,images/crocodile.png
+P16,8,Drum set,Expressive confusion,Cow,Drum set,images/drum_set.png,images/cow.png,images/drum_set.png
+P16,9,Fish,Expressive confusion,Stairs,Fish,images/fish.png,images/stairs.png,images/fish.png
+P16,10,Toothbrush,Neutral,Bed,Chair,images/toothbrush.png,images/bed.png,images/chair.png
+P16,11,Xylophone,Correct guess,Xylophone,,images/xylophone.png,images/xylophone.png,
+P16,12,Pencil,Correct guess,Pencil,,images/pencil.png,images/pencil.png,
+P16,13,Comb,Neutral,Drum set,Comb,images/comb.png,images/drum_set.png,images/comb.png
+P16,14,Chair,Expressive confusion,Spoon,Cup,images/chair.png,images/spoon.png,images/cup.png
+P16,15,Piano,Neutral,Fish,Piano,images/piano.png,images/fish.png,images/piano.png
+P16,16,Horse,Neutral,Triangle,Spoon,images/horse.png,images/triangle.png,images/spoon.png
+P16,17,Scissors,Correct guess,Scissors,,images/scissors.png,images/scissors.png,
+P16,18,Bed,Expressive confusion,Cup,Bed,images/bed.png,images/cup.png,images/bed.png
+P16,19,Cow,Correct guess,Cow,,images/cow.png,images/cow.png,
+P16,20,Pig,Expressive confusion,Bed,Spoon,images/pig.png,images/bed.png,images/spoon.png
+P16,21,Stairs,Neutral,Cup,Train,images/stairs.png,images/cup.png,images/train.png
+P16,22,Trumpet,Correct guess,Trumpet,,images/trumpet.png,images/trumpet.png,
+P16,23,Book,Expressive confusion,Toothbrush,Table,images/book.png,images/toothbrush.png,images/table.png
+P16,24,Turtle,Correct guess,Turtle,,images/tortoise.png,images/tortoise.png,
+P17,1,Castle,Correct guess,Castle,,images/castle.png,images/castle.png,
+P17,2,Bus,Neutral,Table,Bus,images/bus.png,images/table.png,images/bus.png
+P17,3,Xylophone,Expressive confusion,Triangle,Bird,images/xylophone.png,images/triangle.png,images/bird.png
+P17,4,Spoon,Expressive confusion,Car,Stairs,images/spoon.png,images/car.png,images/stairs.png
+P17,5,Table,Neutral,Chair,Table,images/table.png,images/chair.png,images/table.png
+P17,6,Helicopter,Neutral,Cup,Helicopter,images/helicopter.png,images/cup.png,images/helicopter.png
+P17,7,Bridge,Correct guess,Bridge,,images/bridge.png,images/bridge.png,
+P17,8,Lamp,Expressive confusion,Scissors,Lamp,images/lamp.png,images/scissors.png,images/lamp.png
+P17,9,Stairs,Correct guess,Stairs,,images/stairs.png,images/stairs.png,
+P17,10,Toothbrush,Correct guess,Toothbrush,,images/toothbrush.png,images/toothbrush.png,
+P17,11,Boat,Expressive confusion,Bird,Violin,images/boat.png,images/bird.png,images/violin.png
+P17,12,Turtle,Expressive confusion,Cup,Turtle,images/tortoise.png,images/cup.png,images/tortoise.png
+P17,13,Airplane,Neutral,Xylophone,Comb,images/airplane.png,images/xylophone.png,images/comb.png
+P17,14,Train,Expressive confusion,Book,Train,images/train.png,images/book.png,images/train.png
+P17,15,Motorcycle,Expressive confusion,Chair,Horse,images/motorcycle.png,images/chair.png,images/horse.png
+P17,16,Guitar,Correct guess,Guitar,,images/guitar.png,images/guitar.png,
+P17,17,Bed,Neutral,Violin,Fish,images/bed.png,images/violin.png,images/fish.png
+P17,18,Comb,Correct guess,Comb,,images/comb.png,images/comb.png,
+P17,19,Violin,Expressive confusion,Train,Violin,images/violin.png,images/train.png,images/violin.png
+P17,20,Chair,Neutral,Motorcycle,Chair,images/chair.png,images/motorcycle.png,images/chair.png
+P17,21,Car,Correct guess,Car,,images/car.png,images/car.png,
+P17,22,Piano,Correct guess,Piano,,images/piano.png,images/piano.png,
+P17,23,Fish,Neutral,Pencil,Comb,images/fish.png,images/pencil.png,images/comb.png
+P17,24,Triangle,Neutral,Turtle,Bridge,images/triangle.png,images/tortoise.png,images/bridge.png
+P18,1,Trumpet,Expressive confusion,Cow,Bird,images/trumpet.png,images/cow.png,images/bird.png
+P18,2,Bird,Neutral,Turtle,Cow,images/bird.png,images/tortoise.png,images/cow.png
+P18,3,Bus,Correct guess,Bus,,images/bus.png,images/bus.png,
+P18,4,Cow,Expressive confusion,Lamp,Cow,images/cow.png,images/lamp.png,images/cow.png
+P18,5,Lamp,Neutral,Stairs,Xylophone,images/lamp.png,images/stairs.png,images/xylophone.png
+P18,6,Cup,Correct guess,Cup,,images/cup.png,images/cup.png,
+P18,7,Horse,Correct guess,Horse,,images/horse.png,images/horse.png,
+P18,8,Bridge,Expressive confusion,Trumpet,Triangle,images/bridge.png,images/trumpet.png,images/triangle.png
+P18,9,Book,Neutral,Fish,Book,images/book.png,images/fish.png,images/book.png
+P18,10,Fish,Correct guess,Fish,,images/fish.png,images/fish.png,
+P18,11,Car,Expressive confusion,Piano,Spoon,images/car.png,images/piano.png,images/spoon.png
+P18,12,Boat,Neutral,Spoon,Airplane,images/boat.png,images/spoon.png,images/airplane.png
+P18,13,Airplane,Correct guess,Airplane,,images/airplane.png,images/airplane.png,
+P18,14,Helicopter,Correct guess,Helicopter,,images/helicopter.png,images/helicopter.png,
+P18,15,Scissors,Expressive confusion,Boat,Car,images/scissors.png,images/boat.png,images/car.png
+P18,16,Spoon,Neutral,Trumpet,Spoon,images/spoon.png,images/trumpet.png,images/spoon.png
+P18,17,Castle,Expressive confusion,Piano,Castle,images/castle.png,images/piano.png,images/castle.png
+P18,18,Pig,Neutral,Fish,Pig,images/pig.png,images/fish.png,images/pig.png
+P18,19,Pencil,Expressive confusion,Bus,Pencil,images/pencil.png,images/bus.png,images/pencil.png
+P18,20,Table,Correct guess,Table,,images/table.png,images/table.png,
+P18,21,Train,Neutral,Toothbrush,Train,images/train.png,images/toothbrush.png,images/train.png
+P18,22,Drum set,Neutral,Chair,Bus,images/drum_set.png,images/chair.png,images/bus.png
+P18,23,Crocodile,Correct guess,Crocodile,,images/crocodile.png,images/crocodile.png,
+P18,24,Guitar,Expressive confusion,Crocodile,Guitar,images/guitar.png,images/crocodile.png,images/guitar.png
+P19,1,Cup,Expressive confusion,Chair,Cup,images/cup.png,images/chair.png,images/cup.png
+P19,2,Pencil,Neutral,Toothbrush,Comb,images/pencil.png,images/toothbrush.png,images/comb.png
+P19,3,Book,Correct guess,Book,,images/book.png,images/book.png,
+P19,4,Stairs,Expressive confusion,Castle,Stairs,images/stairs.png,images/castle.png,images/stairs.png
+P19,5,Chair,Correct guess,Chair,,images/chair.png,images/chair.png,
+P19,6,Triangle,Correct guess,Triangle,,images/triangle.png,images/triangle.png,
+P19,7,Trumpet,Neutral,Stairs,Trumpet,images/trumpet.png,images/stairs.png,images/trumpet.png
+P19,8,Comb,Expressive confusion,Xylophone,Comb,images/comb.png,images/xylophone.png,images/comb.png
+P19,9,Bird,Correct guess,Bird,,images/bird.png,images/bird.png,
+P19,10,Crocodile,Expressive confusion,Castle,Triangle,images/crocodile.png,images/castle.png,images/triangle.png
+P19,11,Cow,Neutral,Violin,Lamp,images/cow.png,images/violin.png,images/lamp.png
+P19,12,Drum set,Correct guess,Drum set,,images/drum_set.png,images/drum_set.png,
+P19,13,Motorcycle,Neutral,Comb,Table,images/motorcycle.png,images/comb.png,images/table.png
+P19,14,Table,Expressive confusion,Book,Bed,images/table.png,images/book.png,images/bed.png
+P19,15,Xylophone,Neutral,Table,Stairs,images/xylophone.png,images/table.png,images/stairs.png
+P19,16,Violin,Neutral,Bird,Violin,images/violin.png,images/bird.png,images/violin.png
+P19,17,Pig,Correct guess,Pig,,images/pig.png,images/pig.png,
+P19,18,Horse,Expressive confusion,Car,Horse,images/horse.png,images/car.png,images/horse.png
+P19,19,Turtle,Neutral,Boat,Turtle,images/tortoise.png,images/boat.png,images/tortoise.png
+P19,20,Toothbrush,Expressive confusion,Triangle,Trumpet,images/toothbrush.png,images/triangle.png,images/trumpet.png
+P19,21,Train,Correct guess,Train,,images/train.png,images/train.png,
+P19,22,Bed,Correct guess,Bed,,images/bed.png,images/bed.png,
+P19,23,Scissors,Neutral,Table,Scissors,images/scissors.png,images/table.png,images/scissors.png
+P19,24,Piano,Expressive confusion,Stairs,Spoon,images/piano.png,images/stairs.png,images/spoon.png
+P20,1,Motorcycle,Correct guess,Motorcycle,,images/motorcycle.png,images/motorcycle.png,
+P20,2,Fish,Expressive confusion,Lamp,Fish,images/fish.png,images/lamp.png,images/fish.png
+P20,3,Chair,Expressive confusion,Bridge,Table,images/chair.png,images/bridge.png,images/table.png
+P20,4,Xylophone,Correct guess,Xylophone,,images/xylophone.png,images/xylophone.png,
+P20,5,Triangle,Expressive confusion,Bridge,Triangle,images/triangle.png,images/bridge.png,images/triangle.png
+P20,6,Book,Expressive confusion,Lamp,Book,images/book.png,images/lamp.png,images/book.png
+P20,7,Cow,Correct guess,Cow,,images/cow.png,images/cow.png,
+P20,8,Bed,Expressive confusion,Table,Bed,images/bed.png,images/table.png,images/bed.png
+P20,9,Bus,Expressive confusion,Violin,Cup,images/bus.png,images/violin.png,images/cup.png
+P20,10,Toothbrush,Neutral,Violin,Toothbrush,images/toothbrush.png,images/violin.png,images/toothbrush.png
+P20,11,Guitar,Neutral,Violin,Cow,images/guitar.png,images/violin.png,images/cow.png
+P20,12,Violin,Correct guess,Violin,,images/violin.png,images/violin.png,
+P20,13,Stairs,Neutral,Castle,Trumpet,images/stairs.png,images/castle.png,images/trumpet.png
+P20,14,Helicopter,Expressive confusion,Guitar,Triangle,images/helicopter.png,images/guitar.png,images/triangle.png
+P20,15,Bridge,Neutral,Motorcycle,Bridge,images/bridge.png,images/motorcycle.png,images/bridge.png
+P20,16,Airplane,Expressive confusion,Spoon,Piano,images/airplane.png,images/spoon.png,images/piano.png
+P20,17,Castle,Neutral,Bridge,Bird,images/castle.png,images/bridge.png,images/bird.png
+P20,18,Piano,Neutral,Table,Turtle,images/piano.png,images/table.png,images/tortoise.png
+P20,19,Boat,Correct guess,Boat,,images/boat.png,images/boat.png,
+P20,20,Turtle,Correct guess,Turtle,,images/tortoise.png,images/tortoise.png,
+P20,21,Car,Neutral,Train,Car,images/car.png,images/train.png,images/car.png
+P20,22,Spoon,Correct guess,Spoon,,images/spoon.png,images/spoon.png,
+P20,23,Lamp,Correct guess,Lamp,,images/lamp.png,images/lamp.png,
+P20,24,Comb,Neutral,Turtle,Comb,images/comb.png,images/tortoise.png,images/comb.png
+P21,1,Cup,Neutral,Boat,Bird,images/cup.png,images/boat.png,images/bird.png
+P21,2,Car,Correct guess,Car,,images/car.png,images/car.png,
+P21,3,Lamp,Expressive confusion,Book,Lamp,images/lamp.png,images/book.png,images/lamp.png
+P21,4,Pig,Expressive confusion,Trumpet,Pig,images/pig.png,images/trumpet.png,images/pig.png
+P21,5,Scissors,Correct guess,Scissors,,images/scissors.png,images/scissors.png,
+P21,6,Guitar,Correct guess,Guitar,,images/guitar.png,images/guitar.png,
+P21,7,Drum set,Expressive confusion,Pencil,Book,images/drum_set.png,images/pencil.png,images/book.png
+P21,8,Motorcycle,Expressive confusion,Toothbrush,Chair,images/motorcycle.png,images/toothbrush.png,images/chair.png
+P21,9,Pencil,Correct guess,Pencil,,images/pencil.png,images/pencil.png,
+P21,10,Helicopter,Neutral,Bird,Drum set,images/helicopter.png,images/bird.png,images/drum_set.png
+P21,11,Toothbrush,Correct guess,Toothbrush,,images/toothbrush.png,images/toothbrush.png,
+P21,12,Horse,Neutral,Guitar,Horse,images/horse.png,images/guitar.png,images/horse.png
+P21,13,Train,Expressive confusion,Xylophone,Train,images/train.png,images/xylophone.png,images/train.png
+P21,14,Bus,Neutral,Helicopter,Bus,images/bus.png,images/helicopter.png,images/bus.png
+P21,15,Spoon,Expressive confusion,Horse,Spoon,images/spoon.png,images/horse.png,images/spoon.png
+P21,16,Bridge,Correct guess,Bridge,,images/bridge.png,images/bridge.png,
+P21,17,Castle,Correct guess,Castle,,images/castle.png,images/castle.png,
+P21,18,Crocodile,Neutral,Train,Crocodile,images/crocodile.png,images/train.png,images/crocodile.png
+P21,19,Bird,Expressive confusion,Bed,Helicopter,images/bird.png,images/bed.png,images/helicopter.png
+P21,20,Airplane,Neutral,Chair,Xylophone,images/airplane.png,images/chair.png,images/xylophone.png
+P21,21,Table,Neutral,Motorcycle,Helicopter,images/table.png,images/motorcycle.png,images/helicopter.png
+P21,22,Trumpet,Correct guess,Trumpet,,images/trumpet.png,images/trumpet.png,
+P21,23,Fish,Neutral,Drum set,Fish,images/fish.png,images/drum_set.png,images/fish.png
+P21,24,Boat,Expressive confusion,Stairs,Drum set,images/boat.png,images/stairs.png,images/drum_set.png
+P22,1,Chair,Neutral,Trumpet,Chair,images/chair.png,images/trumpet.png,images/chair.png
+P22,2,Triangle,Neutral,Pencil,Piano,images/triangle.png,images/pencil.png,images/piano.png
+P22,3,Cow,Expressive confusion,Car,Cow,images/cow.png,images/car.png,images/cow.png
+P22,4,Helicopter,Correct guess,Helicopter,,images/helicopter.png,images/helicopter.png,
+P22,5,Bridge,Expressive confusion,Castle,Stairs,images/bridge.png,images/castle.png,images/stairs.png
+P22,6,Stairs,Correct guess,Stairs,,images/stairs.png,images/stairs.png,
+P22,7,Bird,Neutral,Lamp,Piano,images/bird.png,images/lamp.png,images/piano.png
+P22,8,Horse,Correct guess,Horse,,images/horse.png,images/horse.png,
+P22,9,Trumpet,Expressive confusion,Motorcycle,Trumpet,images/trumpet.png,images/motorcycle.png,images/trumpet.png
+P22,10,Train,Neutral,Scissors,Train,images/train.png,images/scissors.png,images/train.png
+P22,11,Cup,Correct guess,Cup,,images/cup.png,images/cup.png,
+P22,12,Drum set,Neutral,Table,Spoon,images/drum_set.png,images/table.png,images/spoon.png
+P22,13,Pig,Neutral,Bus,Pig,images/pig.png,images/bus.png,images/pig.png
+P22,14,Piano,Correct guess,Piano,,images/piano.png,images/piano.png,
+P22,15,Comb,Correct guess,Comb,,images/comb.png,images/comb.png,
+P22,16,Violin,Expressive confusion,Lamp,Spoon,images/violin.png,images/lamp.png,images/spoon.png
+P22,17,Turtle,Expressive confusion,Stairs,Turtle,images/tortoise.png,images/stairs.png,images/tortoise.png
+P22,18,Crocodile,Correct guess,Crocodile,,images/crocodile.png,images/crocodile.png,
+P22,19,Pencil,Expressive confusion,Book,Stairs,images/pencil.png,images/book.png,images/stairs.png
+P22,20,Book,Neutral,Crocodile,Book,images/book.png,images/crocodile.png,images/book.png
+P22,21,Table,Correct guess,Table,,images/table.png,images/table.png,
+P22,22,Xylophone,Expressive confusion,Helicopter,Fish,images/xylophone.png,images/helicopter.png,images/fish.png
+P22,23,Scissors,Expressive confusion,Toothbrush,Scissors,images/scissors.png,images/toothbrush.png,images/scissors.png
+P22,24,Bed,Neutral,Scissors,Piano,images/bed.png,images/scissors.png,images/piano.png
+P23,1,Boat,Neutral,Castle,Boat,images/boat.png,images/castle.png,images/boat.png
+P23,2,Stairs,Expressive confusion,Comb,Stairs,images/stairs.png,images/comb.png,images/stairs.png
+P23,3,Motorcycle,Neutral,Spoon,Motorcycle,images/motorcycle.png,images/spoon.png,images/motorcycle.png
+P23,4,Triangle,Correct guess,Triangle,,images/triangle.png,images/triangle.png,
+P23,5,Fish,Correct guess,Fish,,images/fish.png,images/fish.png,
+P23,6,Violin,Neutral,Drum set,Castle,images/violin.png,images/drum_set.png,images/castle.png
+P23,7,Spoon,Neutral,Pencil,Spoon,images/spoon.png,images/pencil.png,images/spoon.png
+P23,8,Book,Correct guess,Book,,images/book.png,images/book.png,
+P23,9,Comb,Expressive confusion,Horse,Cup,images/comb.png,images/horse.png,images/cup.png
+P23,10,Piano,Expressive confusion,Spoon,Trumpet,images/piano.png,images/spoon.png,images/trumpet.png
+P23,11,Bed,Correct guess,Bed,,images/bed.png,images/bed.png,
+P23,12,Car,Expressive confusion,Crocodile,Guitar,images/car.png,images/crocodile.png,images/guitar.png
+P23,13,Cup,Expressive confusion,Bird,Cup,images/cup.png,images/bird.png,images/cup.png
+P23,14,Airplane,Correct guess,Airplane,,images/airplane.png,images/airplane.png,
+P23,15,Bird,Correct guess,Bird,,images/bird.png,images/bird.png,
+P23,16,Lamp,Neutral,Cup,Cow,images/lamp.png,images/cup.png,images/cow.png
+P23,17,Cow,Neutral,Pig,Airplane,images/cow.png,images/pig.png,images/airplane.png
+P23,18,Castle,Expressive confusion,Train,Castle,images/castle.png,images/train.png,images/castle.png
+P23,19,Bus,Correct guess,Bus,,images/bus.png,images/bus.png,
+P23,20,Guitar,Expressive confusion,Xylophone,Cow,images/guitar.png,images/xylophone.png,images/cow.png
+P23,21,Toothbrush,Expressive confusion,Horse,Toothbrush,images/toothbrush.png,images/horse.png,images/toothbrush.png
+P23,22,Turtle,Neutral,Bed,Turtle,images/tortoise.png,images/bed.png,images/tortoise.png
+P23,23,Xylophone,Neutral,Piano,Cow,images/xylophone.png,images/piano.png,images/cow.png
+P23,24,Chair,Correct guess,Chair,,images/chair.png,images/chair.png,
+P24,1,Helicopter,Expressive confusion,Toothbrush,Piano,images/helicopter.png,images/toothbrush.png,images/piano.png
+P24,2,Motorcycle,Correct guess,Motorcycle,,images/motorcycle.png,images/motorcycle.png,
+P24,3,Airplane,Expressive confusion,Drum set,Airplane,images/airplane.png,images/drum_set.png,images/airplane.png
+P24,4,Scissors,Neutral,Spoon,Triangle,images/scissors.png,images/spoon.png,images/triangle.png
+P24,5,Horse,Expressive confusion,Bus,Horse,images/horse.png,images/bus.png,images/horse.png
+P24,6,Drum set,Correct guess,Drum set,,images/drum_set.png,images/drum_set.png,
+P24,7,Table,Expressive confusion,Chair,Table,images/table.png,images/chair.png,images/table.png
+P24,8,Chair,Expressive confusion,Bird,Toothbrush,images/chair.png,images/bird.png,images/toothbrush.png
+P24,9,Lamp,Correct guess,Lamp,,images/lamp.png,images/lamp.png,
+P24,10,Toothbrush,Neutral,Pencil,Comb,images/toothbrush.png,images/pencil.png,images/comb.png
+P24,11,Violin,Correct guess,Violin,,images/violin.png,images/violin.png,
+P24,12,Pig,Correct guess,Pig,,images/pig.png,images/pig.png,
+P24,13,Castle,Neutral,Turtle,Castle,images/castle.png,images/tortoise.png,images/castle.png
+P24,14,Trumpet,Neutral,Xylophone,Spoon,images/trumpet.png,images/xylophone.png,images/spoon.png
+P24,15,Bus,Expressive confusion,Guitar,Cow,images/bus.png,images/guitar.png,images/cow.png
+P24,16,Bridge,Neutral,Violin,Bridge,images/bridge.png,images/violin.png,images/bridge.png
+P24,17,Train,Correct guess,Train,,images/train.png,images/train.png,
+P24,18,Pencil,Neutral,Train,Pencil,images/pencil.png,images/train.png,images/pencil.png
+P24,19,Guitar,Neutral,Cup,Horse,images/guitar.png,images/cup.png,images/horse.png
+P24,20,Fish,Expressive confusion,Cow,Fish,images/fish.png,images/cow.png,images/fish.png
+P24,21,Car,Neutral,Boat,Car,images/car.png,images/boat.png,images/car.png
+P24,22,Boat,Correct guess,Boat,,images/boat.png,images/boat.png,
+P24,23,Crocodile,Expressive confusion,Motorcycle,Airplane,images/crocodile.png,images/motorcycle.png,images/airplane.png
+P24,24,Spoon,Correct guess,Spoon,,images/spoon.png,images/spoon.png,
+P25,1,Cup,Neutral,Car,Table,images/cup.png,images/car.png,images/table.png
+P25,2,Pencil,Correct guess,Pencil,,images/pencil.png,images/pencil.png,
+P25,3,Stairs,Neutral,Bed,Stairs,images/stairs.png,images/bed.png,images/stairs.png
+P25,4,Boat,Expressive confusion,Castle,Boat,images/boat.png,images/castle.png,images/boat.png
+P25,5,Train,Expressive confusion,Cup,Train,images/train.png,images/cup.png,images/train.png
+P25,6,Scissors,Correct guess,Scissors,,images/scissors.png,images/scissors.png,
+P25,7,Bridge,Correct guess,Bridge,,images/bridge.png,images/bridge.png,
+P25,8,Table,Neutral,Bed,Bridge,images/table.png,images/bed.png,images/bridge.png
+P25,9,Guitar,Correct guess,Guitar,,images/guitar.png,images/guitar.png,
+P25,10,Drum set,Expressive confusion,Turtle,Chair,images/drum_set.png,images/tortoise.png,images/chair.png
+P25,11,Triangle,Expressive confusion,Horse,Scissors,images/triangle.png,images/horse.png,images/scissors.png
+P25,12,Cow,Correct guess,Cow,,images/cow.png,images/cow.png,
+P25,13,Comb,Neutral,Chair,Xylophone,images/comb.png,images/chair.png,images/xylophone.png
+P25,14,Bed,Expressive confusion,Pig,Bed,images/bed.png,images/pig.png,images/bed.png
+P25,15,Crocodile,Neutral,Book,Crocodile,images/crocodile.png,images/book.png,images/crocodile.png
+P25,16,Xylophone,Correct guess,Xylophone,,images/xylophone.png,images/xylophone.png,
+P25,17,Piano,Neutral,Train,Piano,images/piano.png,images/train.png,images/piano.png
+P25,18,Book,Expressive confusion,Bird,Book,images/book.png,images/bird.png,images/book.png
+P25,19,Trumpet,Correct guess,Trumpet,,images/trumpet.png,images/trumpet.png,
+P25,20,Bird,Expressive confusion,Train,Drum set,images/bird.png,images/train.png,images/drum_set.png
+P25,21,Helicopter,Neutral,Violin,Helicopter,images/helicopter.png,images/violin.png,images/helicopter.png
+P25,22,Turtle,Correct guess,Turtle,,images/tortoise.png,images/tortoise.png,
+P25,23,Pig,Expressive confusion,Trumpet,Scissors,images/pig.png,images/trumpet.png,images/scissors.png
+P25,24,Horse,Neutral,Helicopter,Drum set,images/horse.png,images/helicopter.png,images/drum_set.png

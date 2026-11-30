@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Reachy Charades — Experimenter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f5f7;
+            text-align: center;
+            margin: 0;
+            padding: 50px 20px;
+        }
+
+        main {
+            max-width: 700px;
+            margin: auto;
+            padding: 30px;
+            background: white;
+            border-radius: 14px;
+        }
+
+        .details {
+            font-size: 19px;
+            line-height: 1.5;
+        }
+
+        button {
+            background: #38618c;
+            color: white;
+            border: 0;
+            border-radius: 8px;
+            padding: 13px 20px;
+            font-size: 18px;
+            margin: 7px;
+            cursor: pointer;
+        }
+
+        button:disabled {
+            background: #aaa;
+            cursor: not-allowed;
+        }
+
+        #error {
+            color: #b42318;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <h1>Experimenter Control Panel</h1>
+
+    
+    <h3>Select Participant</h3>
+
+    <select id="participantSelect"></select>
+
+    <button onclick="loadParticipant()">
+        Load Participant
+    </button>
+
+    <p>
+        Current participant:
+        <strong id="loadedParticipant">P01</strong>
+    </p>
+
+    <hr>
+
+
+    <div class="details">
+        <p id="progress">Loading...</p>
+
+        <p>
+            Concept: <strong id="concept">-</strong>
+        </p>
+
+        <p>
+            First guess: <strong id="firstGuess">-</strong>
+        </p>
+
+        <p>
+            Second guess: <strong id="secondGuess">-</strong>
+        </p>
+
+        <p>
+            Condition: <strong id="condition">-</strong>
+        </p>
+
+        <p>
+            Stage: <strong id="stage">-</strong>
+        </p>
+    </div>
+
+    <button
+        id="endButton"
+        onclick="sendAction('/api/gesture/end')"
+        disabled>
+        End Gesture
+    </button>
+
+    <button
+        id="continueButton"
+        onclick="sendAction('/api/guess/continue')"
+        disabled>
+        Continue
+    </button>
+
+    <button
+        id="nextButton"
+        onclick="sendAction('/api/trial/next')"
+        disabled>
+        Next Trial
+    </button>
+
+    <button
+        id="resetButton"
+        onclick="sendAction('/api/trial/reset')">
+        Reset Current Trial
+    </button>
+
+    <button onclick="restartSession()">
+        Restart Demo
+    </button>
+
+    <p id="error"></p>
+
+</main>
+
+<script>
+
+    let busy = false;
+
+
+    // ---------------------------------------
+    // SEND AN ACTION TO PYTHON
+    // ---------------------------------------
+
+
+// Fill the dropdown with P01 to P25
+    const selector = document.getElementById("participantSelect");
+
+    for (let i = 1; i <= 25; i++) {
+        const id = "P" + String(i).padStart(2, "0");
+        selector.add(new Option(id, id));
+    }
+
+
+    // Load the selected participant's trials
+    async function loadParticipant() {
+
+        const participant = selector.value;
+
+        if (!confirm(`Load ${participant}? Current progress will reset.`)) {
+            return;
+        }
+
+        await sendAction(
+            `/api/session/load?participant_id=${participant}`
+        );
+    }
+
+
+    async function sendAction(url) {
+
+        if (busy) return;
+
+        busy = true;
+
+        try {
+
+            const response = await fetch(
+                url,
+                { method: "POST" }
+            );
+
+            if (!response.ok) {
+
+                const error = await response.json();
+
+                throw new Error(
+                    error.detail || "Action failed"
+                );
+            }
+
+            await updatePage();
+
+        } catch (error) {
+
+            document.getElementById("error").textContent =
+                error.message;
+
+        } finally {
+
+            busy = false;
+        }
+    }
+
+
+    // ---------------------------------------
+    // RESTART DEMONSTRATION
+    // ---------------------------------------
+
+    async function restartSession() {
+
+        if (confirm("Restart from trial 1?")) {
+
+            await sendAction(
+                "/api/session/reset"
+            );
+        }
+    }
+
+
+    // ---------------------------------------
+    // UPDATE EXPERIMENTER INTERFACE
+    // ---------------------------------------
+
+    async function updatePage() {
+
+        try {
+
+            const response = await fetch(
+                "/api/experimenter-state",
+                { cache: "no-store" }
+            );
+
+            if (!response.ok) {
+                throw new Error(
+                    "Cannot reach the Python server."
+                );
+            }
+
+            const data = await response.json();
+            document.getElementById("loadedParticipant").textContent =
+                data.participant_id;
+                
+            document.getElementById("progress").textContent =
+                `Trial ${data.trial_number} of ${data.total_trials}`;
+
+            document.getElementById("concept").textContent =
+                data.concept || "-";
+
+            document.getElementById("firstGuess").textContent =
+                data.first_guess || "-";
+
+            document.getElementById("secondGuess").textContent =
+                data.second_guess || "-";
+
+            document.getElementById("condition").textContent =
+                data.condition || "-";
+
+            document.getElementById("stage").textContent =
+                data.stage;
+
+            document.getElementById("error").textContent = "";
+
+            // End gesture button
+            document.getElementById("endButton").disabled =
+                ![
+                    "gesturing",
+                    "repair_gesturing"
+                ].includes(data.stage);
+
+            // Continue button
+            document.getElementById("continueButton").disabled =
+                ![
+                    "guess",
+                    "repair_guess"
+                ].includes(data.stage);
+
+            // Change button label based on stage
+            document.getElementById("continueButton").textContent =
+                data.stage === "repair_guess"
+                    ? "Finish Trial"
+                    : data.condition === "correct"
+                    ? "Finish Correct Trial"
+                    : "Allow Second Gesture";
+
+            // Next trial button
+            document.getElementById("nextButton").disabled =
+                data.stage !== "finished";
+
+            // Reset button
+            document.getElementById("resetButton").disabled =
+                data.stage === "session_finished";
+
+        } catch (error) {
+
+            document.getElementById("error").textContent =
+                error.message;
+        }
+    }
+
+
+    // Update every 300 milliseconds
+    setInterval(updatePage, 300);
+
+    updatePage();
+
+</script>
+
+</body>
+</html>
