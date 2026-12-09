@@ -8,17 +8,15 @@ root = Path(__file__).resolve().parent.parent
 
 pool_file = root / "stimuli" / "NEMO_Reachy_stimulus_pool.csv"
 output_file = root / "stimuli" / "NEMO_Reachy_trial_schedule.csv"
-# Use the same randomization every time
+
 random.seed(20261025)
 
-# Load all 35 concepts
+# Load all 35 concepts and shuffle
 with open(pool_file, newline="", encoding="utf-8-sig") as file:
     concepts = list(csv.DictReader(file))
 
-# Shuffle the concepts
 random.shuffle(concepts)
 
-# Store the image path for each concept
 images = {}
 
 for concept in concepts:
@@ -40,7 +38,7 @@ for participant in range(1, 26):
     # Create 24 trials per participant
     for i in range(24):
 
-        # Select concepts without repeating within a participant
+        # Select 24 different concepts
         index = ((participant - 1) * 24 + i) % 35
         concept = concepts[index]
 
@@ -89,7 +87,7 @@ for participant in range(1, 26):
         for trial in selected_trials:
             trial["second_guess"] = trial["target"]
 
-    #make sure the conditions are somewhat balanced troughout the experiment
+    #make sure the conditions are somewhat balanced 
     while True:
 
         random.shuffle(trials)
@@ -115,7 +113,7 @@ for participant in range(1, 26):
         if not three_in_a_row:
             break
 
-    # Add trial numbers and second-guess images
+    # Add trial numbers and second guess images
     for number, trial in enumerate(trials, start=1):
 
         trial["trial"] = number
