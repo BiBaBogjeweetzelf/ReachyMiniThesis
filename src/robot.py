@@ -5,8 +5,8 @@ from reachy_mini.motion.recorded_move import RecordedMoves
 
 
 # Robot settings
-ROBOT_IP = "145.101.105.147"
-USE_ROBOT = True  # Set to True to use the physical robot
+ROBOT_IP = "145.101.107.1"
+USE_ROBOT = True  
 
 # Load the confusion animation
 emotions = RecordedMoves(
