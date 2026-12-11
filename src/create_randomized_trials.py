@@ -23,8 +23,6 @@ for concept in concepts:
     name = concept["display_label"]
     images[name] = concept["image_relpath"]
 
-labels = list(images.keys())
-
 conditions = ["Neutral", "Expressive confusion", "Correct guess"]
 
 all_trials = []
@@ -35,11 +33,11 @@ for participant in range(1, 26):
 
     trials = []
 
-    # Create 24 trials per participant
-    for i in range(24):
+    # Create 18 trials per participant
+    for i in range(18):
 
-        # Select 24 different concepts
-        index = ((participant - 1) * 24 + i) % 35
+        # Select 18 different concepts
+        index = ((participant - 1) * 18 + i) % 35
         concept = concepts[index]
 
         target = concept["display_label"]
@@ -50,19 +48,10 @@ for participant in range(1, 26):
             second_guess = ""
 
         else:
-            # Select a random incorrect first guess
-            first_guess = random.choice(labels)
+            # Use similar incorrect guesses from the stimulus pool
+            first_guess = concept["wrong_guess"]
+            second_guess = concept["backup_guess"]
 
-            while first_guess == target:
-                first_guess = random.choice(labels)
-
-            # Select a different incorrect second guess
-            second_guess = random.choice(labels)
-
-            while second_guess == target or second_guess == first_guess:
-                second_guess = random.choice(labels)
-
-        # Add this trial
         trials.append({
             "participant_id": f"P{participant:02d}",
             "target": target,
@@ -73,7 +62,7 @@ for participant in range(1, 26):
             "guess_image": images[first_guess]
         })
 
-    # Make 4 second guesses correct in each repair condition
+    # Make 3 second guesses correct in each repair condition
     for condition in ["Neutral", "Expressive confusion"]:
 
         matching_trials = []
@@ -82,12 +71,12 @@ for participant in range(1, 26):
             if trial["trial_type"] == condition:
                 matching_trials.append(trial)
 
-        selected_trials = random.sample(matching_trials, 4)
+        selected_trials = random.sample(matching_trials, 3)
 
         for trial in selected_trials:
             trial["second_guess"] = trial["target"]
 
-    #make sure the conditions are somewhat balanced 
+    # Shuffle trials and avoid too many identical conditions in a row
     while True:
 
         random.shuffle(trials)
@@ -105,7 +94,7 @@ for participant in range(1, 26):
 
         three_in_a_row = False
 
-        for i in range(22):
+        for i in range(16):
             if order[i] == order[i + 1] == order[i + 2]:
                 three_in_a_row = True
                 break
@@ -148,5 +137,3 @@ with open(output_file, "w", newline="", encoding="utf-8-sig") as file:
 
 print("Created", len(all_trials), "trials")
 print("Saved to:", output_file)
-
-

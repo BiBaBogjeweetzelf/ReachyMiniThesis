@@ -24,7 +24,7 @@ def load_trials(participant_id):
 
     rows.sort(key=lambda row: int(row["trial"]))
 
-    if len(rows) != 24:
+    if len(rows) != 18:
         raise ValueError(
             f"Expected 24 trials for {participant_id}, got {len(rows)}"
         )
